@@ -1,0 +1,115 @@
+/* Unused CSS Rules */
+
+/* Assuming these styles are not used based on common practices */
+.icon {
+  color: #0e1313;
+  font-size: 20px;
+  cursor: pointer;
+  display: none; /* This might be unused if no icons are present */
+}
+
+.navbar .menu-list li a:hover {
+  color: #0e1313; /* Hover state might not be used if no links are present */
+}
+
+.play .row .right-col img {
+  display: grid; /* This might be unused if no images are displayed in this context */
+  margin: auto;
+  width: 100%;
+  max-width: 200px;
+}
+
+.about-content .image-container img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 1rem; /* This might be unused if no images are displayed in this context */
+}
+
+.contact .social-media a:hover .fa-instagram {
+  color: #f14843; /* Specific hover styles might not be used if no social media icons are present */
+}
+
+.contact .social-media a:hover .fa-facebook {
+  color: #3b5998;
+}
+
+.contact .social-media a:hover .fa-linkedin {
+  color: #0077b5;
+}
+
+.contact .social-media a:hover .fa-twitter {
+  color: #00acee;
+}
+
+.contact .social-media a:hover .fa-github {
+  color: #111;
+}
+
+/* Feedback styles might not be used if no feedback section is present */
+.feedback .title {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+#feedbackForm {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#feedbackForm label {
+  display: block;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+#feedbackTextarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+#feedbackForm button {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#feedbackForm button:hover {
+  background-color: #45a049;
+}
+
+/* Search styles might not be used if no search functionality is present */
+.search-bar {
+  margin-bottom: 20px;
+}
+
+#songSearchInput {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+/* Search button styles might not be used if no search button is present */
+.searchtop-btn {
+  background-color: red; /* Set the background color */
+  color: black; /* Set the text color */
+  border: none; /* Remove default border */
+  border-radius: 5px; /* Add rounded corners */
+  cursor: pointer; /* Add a pointer cursor on hover */
+  transition: background-color 0.3s ease; /* Add a smooth transition effect */
+}
+
+.searchtop-btn:hover {
+  background-color: darkmagenta; /* Change background color on hover */
+}
